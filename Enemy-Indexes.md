@@ -40,3 +40,5 @@
 When "Shuffle Spell Spell enemy" is on, it sets the index of the spell spell enemy to one of the marked indexes. When you convert an enemy, it will turn into the enemy corresponding to that index in that enemy set.
 
 When a non-GP palace room contains enemies, that room will contain enemies based on the index used and palace set. For example if you design a room for palace 1 and use a Mago, it will swap to a Wizrobe if the room is used in palace 6.
+
+If an enemy listed is blank, it either does nothing or crashes the game. Avoid situations where you could accidentally trigger such an enemy to spawn!
