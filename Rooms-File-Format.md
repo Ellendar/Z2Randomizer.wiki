@@ -9,7 +9,7 @@ The room object has the following properties
 * Enemies - String used in the ROM to represent the "vanilla" enemies for that room. Format to be documented elsewhere.
 * SideviewData - String representing the structure of the room. Format to be documented elsewhere.
 * Bitmask - Format to be documented elsewhere.
-* Requirements - List of things this room can be traversed with. An array of requirements represents OR conditions. An array within that array represents an AND condition, which are ORed with the other conditions in the base array. For example: [GLOVE, FAIRY] means glove OR fairy can traverse the room. [FAIRY, [JUMP, DASH]] means fairy or both jump and dash. \[[JUMP, GLOVE\]] would mean specifically jump and glove are both required. [] is a room with no requirements. Possible requirement types are [JUMP, FAIRY, UPSTAB, DOWNSTAB, KEY, DASH, GLOVE, REFLECT, SPELL, FIVE_CONTAINERS, SIX_CONTAINERS, SEVEN_CONTAINERS, EIGHT_CONTAINERS, TROPHY, MEDICINE, CHILD]
+* Requirements - List of things this room can be traversed with. An array of requirements represents OR conditions. An array within that array represents an AND condition, which are ORed with the other conditions in the base array. For example: [GLOVE, FAIRY] means glove OR fairy can traverse the room. [FAIRY, [JUMP, DASH]] means fairy or both jump and dash. [ [JUMP, GLOVE] ] would mean specifically jump and glove are both required. [] is a room with no requirements. Possible requirement types are [JUMP, FAIRY, UPSTAB, DOWNSTAB, KEY, DASH, GLOVE, REFLECT, SPELL, FIVE_CONTAINERS, SIX_CONTAINERS, SEVEN_CONTAINERS, EIGHT_CONTAINERS, TROPHY, MEDICINE, CHILD]
 * HasItem - true if the room is an item room.
 * HasBoss - true if the room has a boss. This is true of both boss rooms and passthrough or item rooms that contain bosses, but are not the end of dungeon boss room.
 * IsBossRoom - true if this is a boss room, meaning the room at the end of the dungeon with the crystal statue (or dark link)
@@ -22,5 +22,5 @@ The room object has the following properties
 * IsEntrance - true if this room is a palace entrance
 * PalaceNumber - if this is non-null, this room can only be included in the palace number indicated (7 for GP), otherwise the room can appear in any palace
 * PalaceGroup - Only used for vanilla palaces.
-* LinkedRoomName - Used for linking rooms to implement segmented rooms. See detail below.
+* LinkedRoomName - Used for linking rooms to implement segmented rooms. If a room is segmented, it needs 2 rooms in the file in order to work properly. One room should be marked as enabled, the other not (otherwise the room will appear twice as often). Both rooms should have their names set, and LinkedRoomName set to the name of the other. Each half of the room should only have the exit data for exits connected to that segment. Other exits should be set to FC. If either half of the room is an item room, that room MUST be the enabled room.
 * Author - Name of the author of the room.
