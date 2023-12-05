@@ -10,7 +10,7 @@
 | 7     | Bat                     | Bat                  | Moa                        | Moa                        | Blue Bat                 | x                        |
 | 8     |                         |                      | Falling Block Generator    | Falling Block Generator    |                          |                          |
 | 9     |                         |                      | Single Falling Block       | Single Falling Block       |                          |                          |
-| A     | Red Bat                 | Red Bat              | Sin Wave Head Generaor     | Sin Wave Head Generaor     | Red Bat                  |                          |
+| A     | Red Bat                 | Red Bat              | Sin Wave Head Generator    | Unhorsed Rebo (do not use) | Red Bat                  |                          |
 | B     | Bubble Generator        | Bubble Generator     | Tinsu Generator            | Tinsu Generator            | Bubble Generator         |                          |
 | C     | Rock Generator          | buggy                | Single Tinsu               | Single Tinsu               | Rock Generator           |                          |
 | D     | Red Spider              | Red Spider           | Dripper                    | Dripper                    | Red Spider               |                          |
