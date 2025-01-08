@@ -2,8 +2,9 @@ Beginning with version 4.3.13, Z2Randomizer incorporates [z2ft](https://github.c
 
 Custom music has proven very popular in other randomizers. However, there is an important caveat: FamiTracker is a much more powerful music engine than Z2's own. This allows custom music to be much more complex than Z2's engine allows (and much more faithfully reproduce music from other games), but it also means playing custom music uses more of the CPU, potentially increasing the range of situations that will experience lag. As such there is a tradeoff to keep in mind.
 
-Two options in the `Customize` tab control custom music:
+Several options in the `Customize` tab control custom music:
 * `Use Custom Music If Any` enables the use of custom music if any is provided (see Libraries).
+* `Mix Custom and Original Music` includes the original Z2 tracks in the music shuffle candidates when using custom music. If disabled, original Z2 tracks will only be selected for uses that have no custom music candidates.
 * `Disable Unsafe Music` excludes tracks that are likely to be non-streaming-safe - that is, they are liable to be caught by copyright scanners on streaming platforms like Twitch. This should generally be enabled for seeds which are streamed, but may be disabled for seeds played privately to allow a larger music selection.
 
 **IMPORTANT**: There is currently a bug in z2ft that can make games played on save slot #2 uncompletable. **Do not use save slot #2 when custom music is enabled.**
