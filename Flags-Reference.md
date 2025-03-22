@@ -1,0 +1,5 @@
+[[Start|StartConfigurationReference]]
+[[Overworld|StartConfigurationReference]]
+[[Overworld|StartConfigurationReference]]
+[[Overworld|StartConfigurationReference]]
+[[Overworld|StartConfigurationReference]]
