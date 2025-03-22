@@ -1,7 +1,7 @@
 # Flags Reference
 
 [[Start|StartConfigurationReference]]<br>
-[[Overworld|StartConfigurationReference]]<br>
+[[Overworld|OverworldConfigurationReference]]<br>
 [[Palaces|PalacesConfigurationReference]]<br>
 [[Levels|LevelsConfigurationReference]]<br>
 [[Spells|SpellsConfigurationReference]]<br>
