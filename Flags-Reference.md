@@ -1,5 +1,12 @@
-[[Start|StartConfigurationReference]]
-[[Overworld|StartConfigurationReference]]
-[[Overworld|StartConfigurationReference]]
-[[Overworld|StartConfigurationReference]]
-[[Overworld|StartConfigurationReference]]
+# Flags Reference
+
+[[Start|StartConfigurationReference]]<br>
+[[Overworld|StartConfigurationReference]]<br>
+[[Palaces|PalacesConfigurationReference]]<br>
+[[Levels|LevelsConfigurationReference]]<br>
+[[Spells|SpellsConfigurationReference]]<br>
+[[Enemies|EnemiesConfigurationReference]]<br>
+[[Items|ItemsConfigurationReference]]<br>
+[[Drops|DropsConfigurationReference]]<br>
+[[Hints|HintsConfigurationReference]]<br>
+[[Customize|CustomizeConfigurationReference]]
