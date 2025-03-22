@@ -106,3 +106,44 @@ If selected, one of the woods in the west will have a cluster of encounters and 
 
 You can select a biome for each continent that controls what the shape of the terrain looks like. Some biomes can only occur in some continents. See [[Biomes]] for a description of what each biome does.
 
+## Climate
+
+Where biome controls the shape of the continent, climate controls its composition. Note this option is still somewhat experimental and may cause unusual or extreme continents to be generated.
+
+### Classic
+
+Each terrain type will appear at equal size / frequency. Just like older versions of the randomizer.
+
+### Chaos
+
+The number of seed terrain tiles is massively increased, resulting in a more chaotic appearance. This option may cause seeds to take longer to generate.
+
+### Wetlands
+
+Swampy and wet. Less desert, more/bigger swamps. Yay!
+
+### Great Lakes
+
+Water is less frequent, but much larger. Enjoy more forests but not much desert.
+
+### Scrubland
+
+Dry and open. More desert and no swamp, with scattered graves dotting the landscape.
+
+## Continent Connectors
+
+Controls how continents are connected to each other. There are always 2 connection caves, 1 bridge, and 1 raft connection between continents, but this option controls where they can be.
+
+### Normal
+
+Like vanilla, there are always 2 caves between the West and Death Mountain, a raft between the West and East, and a bridge between the East and Maze Island.
+
+### Transportation shuffle
+
+There are still 2 connections from West to Death Mountain, one from West to East, and one from East to Maze Island, but they can now be of any type.
+
+### Anything goes
+
+The 4 connections can appear from any continent to any continent. The only restrictions are:
+- Each continent must be connected in a way that you can reach it eventually
+- If the raft and bridge appear on the same continent, they are never on the same side (North / South / East / West)
