@@ -10,7 +10,7 @@ Like vanilla, except all the locations have been shuffled to random positions an
 
 ### Vanilla-like
 
-A randomly generated terrain that has similar properties to vanilla. The west will always have a north and south part connected, and east will have a north / middle / south part with various connections. Maze Island will be a randomly generated maze. Death Mountain is a random mountain with a lot of road tiles and caves connecting paths.
+A randomly generated terrain that has similar properties to vanilla. The west continent will always have a north and south part connected, and east continent will have a north / middle / south part with various connections. Maze Island will be a randomly generated maze. Death Mountain is a random mountain with a lot of road tiles and caves connecting paths.
 
 ### Islands
 
@@ -30,7 +30,7 @@ The map is split vertically or horizontally by a mountain range containing a lak
 
 ### Volcano
 
-Similar to caldera, the valley of death is now a volcano in the middle of the map splitting it into two sides. Caves or Valley of Death encounters could be required to cross the volcano. Great Palace (or another random eastern palace if Great Palace is in Shuffle) will be found in the middle of the volcano.
+Similar to caldera, the Valley of Death is now a volcano in the middle of the map splitting it into two sides. Caves or Valley of Death encounters could be required to cross the volcano. Great Palace (or another random eastern palace if Great Palace is in Shuffle) will be found in the middle of the volcano.
 
 ### Random / Random (No vanilla) / Random (No vanilla/shuffle)
 

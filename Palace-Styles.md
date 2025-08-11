@@ -10,20 +10,34 @@ The same rooms as the vanilla version of that palace, but the structure of them 
 
 ## Reconstructed
 
-The classic generated palace style. A new palace is created from the room pool selected. Rooms can connect anywhere, and the geometry is not guaranteed to make sense. Going left 3 times could put you back where you started.
+The classic generated palace style. A new palace is created from the room pool selected. Rooms can connect anywhere, and the geometry is not guaranteed to make sense. Going left 3 times could put you back where you started. However, a connection between two rooms will be the same in both directions - if you enter a room and turn around you will always go back to the previous room.
 
 ## Sequential
 
-Like reconstructed, but the palace is laid out on a coordinate grid. Going in a direction takes you in that direction and the only loops are loops that actually are loop-shaped. Palace rooms are placed down one-by-one wherever they will fit. This results in no bias in terms of which rooms get used, but a bias in the shape of the palace based on the available rooms. It also results in more dead ends than other styles.
+The palace is built from the selected room pool on a coordinate grid. You can only loop back to a previous room by taking a series of exits that form a complete loop — for example, going Right → Down → Left → Up from a room will bring you back to the same room.
+
+Rooms are placed down one-by-one wherever they will fit. Afterwards, dead ends are added to any unconnected exits.
+
+This results in no bias in terms of which rooms are used, but introduces a bias in the shape of the palace based on the available rooms. This style also tends to create more dead ends than other styles.
 
 ## Random walk
-First a random layout is built, then rooms are placed onto that layout according to their shape. The layout falls on a coordinate grid, so relative direction is preserved. Unlike sequential, this avoids bias in shape, but by creating bias in room selection. Rooms that are among the few rooms of their shape are going to appear a lot more often than rooms of common shapes.
+
+The palace is built from the selected room pool on a coordinate grid. You can only loop back to a previous room by taking a series of exits that form a complete loop — for example, going Right → Down → Left → Up from a room will bring you back to the same room.
+
+First, a random layout of connected room shapes is generated. Then rooms that have exit types that fit each shape are placed into it.
+
+Duplicate rooms *may* show up in this palace style, regardless of No Duplicate Rooms-settings. This happens when the generated layout ends up having more rooms of a shape than are available in the room pool.
+
+Unlike the Sequential style, this avoids a bias in the shape of the palace, but introduces a bias in which rooms are selected. Rooms that are among the few rooms of their shape are going to appear a lot more often than rooms of common shapes.
 
 ## Chaos
+
 The opposite of sane layouts. Every exit takes you to another room, but the return path is not guaranteed to take you back to the room you came from. It will be possible to visit all rooms via some path. This style does not appear via any random option. Play at your own risk.
 
-## Random(All Same)
+## Random (All Same)
+
 A random style (other than chaos) is selected, and all palaces will have that style.
 
-## Random(Per Palace)
+## Random (Per Palace)
+
 For each palace, a random style is selected. Each palace's style may be different.

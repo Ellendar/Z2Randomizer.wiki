@@ -2,25 +2,29 @@
 
 These options control how the overworld is generated.
 
-## Allow Palaces to swap continents
+## Allow Palaces to Swap Continents
 
-If selected, palaces can be on continents they aren't usually. For example, palaces 1-3 can be on the East or Maze Island instead of only West.
+In vanilla, palaces 1, 2, and 3 are found on the west continent, 4 is on Maze Island, and 5, 6 are on the east continent. If enabled, any regular palace can be shuffled to any continent.
+
+Each continent will still have the same number of palaces: 3 in the west, 1 on Maze Island, and 3 in the east.
 
 ## Include Great Palace in Shuffle
 
-If selected, Great Palace can appear at any palace location (within the rules of "Allow Palaces to Swap Continents") instead of only in the Valley of Death.
+If enabled, the Great Palace is included in the palace location shuffle, and can appear at any palace location (within the rules of "Allow Palaces to Swap Continents").
+
+If disabled, the Great Palace will always be in the Valley of Death.
 
 ## Shuffle Encounters
 
-If selected, which overworld encounters are on which terrain types are shuffled. For example you might get a swamp large enemy encounter from a small enemy on the desert.
+If enabled, which overworld encounters are on which terrain types are shuffled. For example you might get a swamp large enemy encounter from a small enemy on the desert.
 
-## Allow unsafe path encounters
+## Allow Unsafe Path Encounters
 
-If selected, paths are also included in this shuffle, so the paths may be unsafe (or the non-paths may be safe).
+If enabled, road tiles are also included in the encounter shuffle, meaning roads may be unsafe (and non-roads may be safe).
 
-## Include lava in shuffle
+## Include Lava in Shuffle
 
-If selected, lava tiles (like those in the Valley of Death) are also included in the encounter shuffle.
+If enabled, lava tiles (like those in the Valley of Death) are also included in the encounter shuffle.
 
 ## Encounter Rate
 
@@ -44,26 +48,22 @@ Blocks Town: River devils have besieged a town and you'll need the flute to get 
 
 If enabled, 0-2 of the path blocks on the east may be rocks.
 
-## All Water is Walkable with Boots
+## All Water Is Walkable With Boots
 
-If selected, all water tiles can be walked on with boots. If unselected, the only walkable water will be on water paths marked with a road tile on either end.
+If enabled, all water tiles can be walked on with boots. If unselected, the only walkable water will be on water paths marked with a road tile on either end.
 This flag has no effect on the Vanilla or Vanilla(shuffle) biomes.
 
-##Hide Palace
+## Hide Palace
 
-If selected, one palace will be hidden under three-eyed-rock and require the flute. Look for the same formation of rocks as vanilla.
+If enabled, one palace will be hidden under Three-Eyed Rock and require the flute. Look for the same formation of rocks as in vanilla.
 
 ## Hide Kasuto
 
-If selected, new kasuto will be hidden under a forest tile somewhere in the east and require the hammer. It will always be a single forest tile surrounded on all sides by other terrain.
+If enabled, New Kasuto will be hidden under a forest tile somewhere in the east and require the hammer. It will always be a single forest tile surrounded on all sides by other terrain.
 
-## Hide Less Important Locations
+## Shuffle Which Locations Are Hidden
 
-If selected, locations that only contain minor items or have no value will be hidden within more of the same terrain. Otherwise all such tiles will be surrounded on all sides by other terrain.
-
-## Shuffle Which Location is Hidden
-
-If selected, the location under the New Kasuto forest and three-eyed-rock can be any random location in the east. Has no effect without either of the previous flags.
+If enabled, what is hidden under Three-Eyed Rock and the New Kasuto forest tile can be any random location in the east. This only has an effect if the previous flags are enabled.
 
 ## River Devil Blocks
 
@@ -86,25 +86,49 @@ Oh no! The river devils have risen up and besieged a random town in the east. Yo
 
 One of the previous options is randomly selected.
 
-## Allow Rock blocks on the East
+## Allow Rock Blocks on the East
 
 If selected a rock can block either a path or cave on the east. Otherwise no rocks will appear in the east. Caves may only be blocked if "Allow Connection Caves to be Blocked" is also selected.
 
 ## Restrict Connection Cave Shuffle
 
-If selected, connection caves will always take you in the direction they point. Otherwise any cave can exit at any other cave.
+When this option is selected, passthrough caves will be placed in a more logical way, such that the entrance of a cave will point to where the other side of the cave is. For example, if you enter a cave going north, you know that when you exit the other side of the cave you will be directly north of where you went in. The distance between cave exits is also restricted, such that you can often see the exit before entering the cave.
 
-## Allow connection caves to be blocked
+## Allow Connection Caves to Be Blocked
 
 If selected, caves that connect from one part of the continent to another or between continents can be blocked by rocks. Otherwise, rocks can only block item caves.
 
-## Generate bagu's woods
+## Generate Bagu's Woods
 
-If selected, one of the woods in the west will have a cluster of encounters and bagu's cabin similar to vanilla. Otherwise, bagu's cabin is an isolated forest tile surrounded on all sides by other terrain.
+If enabled, one of the woods in the west will have a cluster of encounters and Bagu's cabin similar to vanilla.
+
+If disabled, Bagu's cabin is an isolated forest tile surrounded on all sides by other terrain.
+
+## Hide Less Important Locations
+
+If enabled, locations that only contain minor items or have no value will be hidden within more of the same terrain.
+
+If disabled, all such tiles will be surrounded on all sides by other terrain.
 
 ## Biomes
 
 You can select a biome for each continent that controls what the shape of the terrain looks like. Some biomes can only occur in some continents. See [[Biomes]] for a description of what each biome does.
+
+## West Continent Biome
+
+See [[Biomes]] for a description of what each biome does.
+
+## East Continent Biome
+
+See [[Biomes]] for a description of what each biome does.
+
+## Maze Island Biome
+
+See [[Biomes]] for a description of what each biome does.
+
+## Death Mountain Biome
+
+See [[Biomes]] for a description of what each biome does.
 
 ## Climate
 
@@ -147,3 +171,7 @@ There are still 2 connections from West to Death Mountain, one from West to East
 The 4 connections can appear from any continent to any continent. The only restrictions are:
 - Each continent must be connected in a way that you can reach it eventually
 - If the raft and bridge appear on the same continent, they are never on the same side (North / South / East / West)
+
+## Vanilla Shuffle Shows Actual Terrain
+
+If a shuffled vanilla map is used, this option will make the shuffled locations show their actual terrain, instead of the original vanilla terrain.

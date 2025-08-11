@@ -16,15 +16,15 @@ Disables in-game music
 
 ## Use Custom Music If Any
 
-Enables playing custom music tracks. See [[Custom Music]] for information on how to set this up.
+Enables playing custom music tracks. Music will be randomly selected from any music libraries found in the Music directory. See [[Custom Music]] for information on how to set this up.
 
 ## Mix Custom and Original Music
 
-If enabled, the normal music will be included in the possible tracks selected by the music shuffler.
+Also include original tracks in the selection when using custom music. If disabled, original tracks will only be selected when no custom tracks exist for a given usage.
 
 ## Disable Unsafe Music
 
-Disables songs marked in the library as being potentially unsafe for streaming.
+Disable songs in the library that are marked as being potentially unsafe for streaming.
 
 ## Fast Spell Casting
 
@@ -42,13 +42,17 @@ Removes rapid flashing that sometimes appears in the base game.
 
 The text for many of the NPCs is replaced with text submitted by the community.
 
-## Disable HUD flash on lag.
+## Disable HUD Flash on Lag
 
 Prevents the HUD from flying all over the place when lag happens. Does not actually reduce the amount of lag.
 
 ## Character Sprite
 
 Selects which sprite to replace Link with. All sprites have the same hitbox / stats and are purely cosmetic. Many sprites are provided, but if you have a different sprite you want to play as, you can add a .IPS file containing the necessary graphics to the Sprites folder and it will automatically be added to the list on restart.
+
+## Change Item Sprites
+
+Some custom character sprites include modified item graphics. If you find this confusing or undesirable, you can disable it here.
 
 ## Tunic Color
 
