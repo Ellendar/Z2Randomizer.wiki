@@ -40,4 +40,4 @@ A random style (other than chaos) is selected, and all palaces will have that st
 
 ## Random (Per Palace)
 
-For each palace, a random style is selected. Each palace's style may be different.
+For each palace, a random style (other than chaos) is selected. Each palace's style may be different.
