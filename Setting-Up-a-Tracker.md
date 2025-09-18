@@ -2,9 +2,9 @@
 
 Tracking the locations you have checked is a great way to make the randomizer more fun and manageable. Below are a couple of options we recommend.
 
-## PopTracker (Recommended if you want map tracking)
+## PopTracker (If you want map tracking)
 
-PopTracker is compatible with the Z2R package originally built for EmoTracker. More importantly, it loads the map tracker much faster than EmoTracker.
+PopTracker is compatible with the Z2R package originally built for EmoTracker. More importantly, it loads the map tracker faster than EmoTracker. Currently, it does not load the variant without the map tracker (if you want to use that variant, see [EmoTracker](#emotracker) below).
 
 ### Step 1: Download PopTracker
 
