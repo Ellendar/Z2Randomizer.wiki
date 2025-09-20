@@ -4,6 +4,8 @@ Tracking the locations you have checked is a great way to make the randomizer mo
 
 ## PopTracker (If you want map tracking)
 
+<img width="588" height="709" alt="PopTracker Example" src="https://github.com/user-attachments/assets/1dfea96e-971b-4310-b901-3265b3aca570" />
+
 PopTracker is compatible with the Z2R package originally built for EmoTracker. More importantly, it loads the map tracker faster than EmoTracker. Currently, it does not load the variant without the map tracker (if you want to use that variant, see [EmoTracker](#emotracker) below).
 
 ### Step 1: Download PopTracker
@@ -41,6 +43,8 @@ Alternative method (if drag & drop doesn’t work):
 ---
 
 ## EmoTracker
+
+<img width="600" height="358" alt="EmoTracker Example" src="https://github.com/user-attachments/assets/32c31030-e8be-4ad2-b0e1-4971e86d7c1e" />
 
 **EmoTracker** is another great tracker. However, note that it is slow to load if you are using the variant with a map tracker.
 
