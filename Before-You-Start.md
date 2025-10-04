@@ -16,7 +16,7 @@ Consider enabling **Generate Spoiler Log** (found in the Hints tab). Having this
 
 ## Learn to Use Up+A
 
-Get comfortable doing **Up+A** (pressed on the 2nd controller to trigger a Game Over) as a strategy to save time. It may even be required in uncommon cases.
+Get comfortable doing **Up+A** (pressed on the 2nd controller when the game is paused to trigger a Game Over) as a strategy to save time. It may even be required in uncommon cases.
 
 Keep in mind that doing Up+A resets your lives and clears any unspent EXP. This is part of the strategic element of playing the randomizer. For example, if you have a good amount of EXP saved up, you may not want to go into a palace and jump into an unknown pit, as there may not be enough enemies to get the EXP needed to level up, and you may not be able to return - forcing you to Up+A and losing it all.
 
