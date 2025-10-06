@@ -62,3 +62,10 @@ Download and install EmoTracker from the official site:
 ### Step 3: Select the Variant
 
 * Choose **“Preliminary 4.4 Randomizer Support”** (no mapping).
+
+
+# Tracker Usage Tips
+
+## Tracking Palace Items from Hints
+
+If you get a hint for an item being in a palace, you can mark which item it is by right-clicking that palace item location - it will show as a P-bag at first - then right-click on the appropriate item and the P-bag icon will change to that item.
