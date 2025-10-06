@@ -2,18 +2,29 @@
 
 ## Enable Helpful Hints
 
-Four randomly selected townsfolk will be given a helpful hint explaining where to find an item. The possible hint givers are any townsperson who is standing still, or any wall that contains text in vanilla. 3/4 of these will be guaranteed not to be a small item.
-
-If "Include Spells in Shuffle", "Include Sword Techniques in Shuffle" and "Include Quest Items in Shuffle" are all enabled, an extra hint is added.
+When enabled, helpful hints are scattered throughout the world. These hints are provided either by townspeople (stationary NPCs only) or by written text on walls. All hint locations correspond to places where readable text appears in the vanilla game. See the [[Hints]] for more details.
 
 ## Enable Spell Item Hints
 
-If visiting a spell location without the required item, the lady blocking the door in Ruto, Mido, and Darunia will give a hint about the location of the required item. If "Shuffle Quest Items" is on, this also includes the spells in Saria and Nabooru, where you will get hints about where to find the mirror and the water.
+When enabled, if visiting a spell location without the required quest item:
+
+- The blocking lady in Ruto, Mido, and Darunia will give a hint to the required item's location (Trophy, Medicine, and Child).
+- With Include Quest Items in Shuffle enabled, this also applies to Saria (Mirror) and Nabooru (Water).
+- With Include Sword Techniques in Shuffle enabled, you can get hints about the locations of Downstab and Upstab by talking to the closed door of the Mido Church and the Upstab knight's house in Darunia.
 
 ## Enable Town Name Hints
 
-Changes the text on the sign at the entrance of town to display the item or spell given by that town's wizard.
+The town entrance sign for each town will display the item or spell given by that town's wizard.
 
 ## Generate Spoiler
 
-Generates a .spoiler file in the same directory as the randomized ROM that contains a summary of what is at each location. Seeds generated with this flag will be totally different than the corresponding non-spoiler seed, so there is no way to retroactively generate a spoiler for a non-spoiler seed.
+Generates two files alongside the randomized ROM:
+
+- spoiler.txt - summary of all item locations and ASCII-drawn palace maps.
+- spoiler.png - map of the generated world.
+
+⚠️ A spoiler seed is generated differently from a non-spoiler seed. It is not possible to retroactively generate a spoiler file for a non-spoiler seed.
+
+## Reveal Walkthrough Walls
+
+Replaces all false wall and floor tiles with background tiles.

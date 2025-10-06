@@ -6,7 +6,7 @@ The same layout as the base game. If shorten palaces is on, 25% to 50% of rooms 
 
 ## Vanilla Shuffle
 
-The same rooms as the vanilla version of that palace, but the structure of them is reordered.
+The same rooms as the vanilla version of that palace, but the structure of them is reordered. The palaces will be the same size as they are in the original game.
 
 ## Reconstructed
 
@@ -20,7 +20,7 @@ Rooms are placed down one-by-one wherever they will fit. Afterwards, dead ends a
 
 This results in no bias in terms of which rooms are used, but introduces a bias in the shape of the palace based on the available rooms. This style also tends to create more dead ends than other styles.
 
-## Random walk
+## Random Walk
 
 The palace is built from the selected room pool on a coordinate grid. You can only loop back to a previous room by taking a series of exits that form a complete loop — for example, going Right → Down → Left → Up from a room will bring you back to the same room.
 

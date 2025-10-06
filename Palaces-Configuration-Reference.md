@@ -1,6 +1,6 @@
 # Palaces
 
-Controls various properties about various palaces. Regardless of settings, link starts at the North Palace, and must beat dark link in Gannon's Palace to be victorious.
+Controls various properties about various palaces. Regardless of settings, link starts at the North Palace, and must beat Dark Link in the Great Palace to be victorious.
 
 ## Normal Palace Style
 
@@ -53,11 +53,11 @@ If selected, the second batch of community-designed custom rooms from version 5.
 
 ## Thunderbird Required
 
-If selected, the path to Dark Link in GP _must_ go through Thunderbird's room. The thunder spell will be required to beat the game. When unselected, Thunderbird still appears in GP, and may be required anyway if the palace style or randomized layout requires it.
+If selected, the path to Dark Link in Great Palace _must_ go through Thunderbird's room. The thunder spell will be required to beat the game. When unselected, Thunderbird still appears in GP, and may be required anyway if the palace style or randomized layout requires it.
 
 ## Remove Thunderbird
 
-If selected, Thunderbird will not appear in GP. For vanilla styles, his room will be removed and bypassed. For generated styles, one additional normal room will appear instead.
+If selected, Thunderbird will not appear in Great Palace. For vanilla styles, his room will be removed and bypassed. For generated styles, one additional normal room will appear instead.
 
 ## Use Custom Rooms File
 
@@ -65,7 +65,7 @@ If selected, rooms will be based on the file CustomRooms.json instead of PalaceR
 
 ## Number of Palaces to Complete
 
-The number of palaces that must be completed to drop the barrier and enter Gannon's Palace. The number of required palaces is a random value between Min and Max (inclusive of both endpoints).
+This is the number of gems you start the game with and therefor the number of palaces that must be completed before being able to enter the Great Palace. The number of required palaces is a random value between Min and Max (inclusive of both endpoints).
 
 ## Restart at Palaces on Game Over
 
@@ -85,7 +85,7 @@ Changes the color palette of each palace to a new random one.
 
 ## Randomize Boss Item Drop
 
-Changes the small item received from defeating a boss from a small key to any small item at random (red jar, blue jar, small key, 1up, or any of the 4 p-bags)
+Changes the item received from defeating a boss from a key to any small item at random (red jar, blue jar, key, 1-up, or any of the 4 p-bags)
 
 ## No Duplicate Rooms (By Layout)
 
@@ -97,11 +97,23 @@ Prevents palace generation from creating duplicate rooms. For this setting, all 
 
 ## Blocking Rooms in Any Palace
 
-Allows rooms that require some spell or item to appear in any palace. Otherwise, palaces can only contain blocks of types that appear in that palace in vanilla. For example a room requiring glove could appear in P2, but not in P1.
+Allows rooms that require an item or spell to traverse to appear in any palace. Otherwise, palaces can only contain blocks according to the following table.
+
+|Blockers by Palace|Locked Door|Glove|Downstab|Upstab|Jump|Fairy|
+|------------------|-----------|-----|--------|------|----|-----|
+|Palace 1          | ✔️        |     |        |      |    |     |
+|Palace 2          | ✔️        | ✔️  |        |      | ✔️ |     |
+|Palace 3          | ✔️        | ✔️  | ✔️     | ✔️  |    |     |
+|Palace 4          | ✔️        |     |        |      | ✔️ | ✔️  |
+|Palace 5          | ✔️        |     |        |      | ✔️ | ✔️  |
+|Palace 6          | ✔️        | ✔️  |        |      | ✔️ | ✔️  |
+|Great Palace      |           | ✔️  | ✔️     | ✔️   | ✔️ | ✔️  |
 
 ## Boss rooms exit to
 
-Selects whether the boss room exits into the overworld (like in vanilla), or more palace rooms. This can be selected for all palaces, Randomly per palace, or Random but the same selection for all palaces. When a palace continues outside, there will always be an Ironknuckle statue right before the exit like in vanilla. When the palace continues, that statue will be removed.
+Selects whether the boss room exits into the overworld (like in vanilla), or more palace rooms. This can be selected for all palaces, Randomly per palace, or Random but the same selection for all palaces. When a palace continues outside, there will always be an Ironknuckle statue right before the exit like in vanilla. When the palace continues, that statue will be removed. 
+
+If the palace continues after the boss, palace item rooms may be behind the boss room.
 
 ## Harder Carock
 

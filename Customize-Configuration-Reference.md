@@ -22,6 +22,10 @@ Enables playing custom music tracks. Music will be randomly selected from any mu
 
 Also include original tracks in the selection when using custom music. If disabled, original tracks will only be selected when no custom tracks exist for a given usage.
 
+## Include Diverse Music
+
+Include music tracks that do not fit the fantasy setting of the game (tracks with the "diverse" tag). This can potentially increase the number of tracks in libraries that may be selected.
+
 ## Disable Unsafe Music
 
 Disable songs in the library that are marked as being potentially unsafe for streaming.

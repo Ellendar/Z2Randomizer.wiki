@@ -4,10 +4,10 @@ These options control what you start with when the game begins.
 
 ## Shuffle Starting Items
 
-If enabled, your starting items will be random.
+When enabled, your starting items will be randomized.
 
-- Checked starting items are guaranteed (regardless of this setting).
-- Unchecked items have a 25% chance each to be a starting item.
+- Checked items are always included (unless you've checked more than the limit below).
+- Unchecked items each have a 25% chance to be included.
 
 ## Starting Item Limit
 
@@ -15,16 +15,20 @@ Options: No limit / 1 / 2 / 4
 
 Sets an upper limit on the number of starting items.
 
-All checked items are guaranteed starting items. Additional items have a 25% chance of being included, in no particular order, up to this limit.
+- If you check fewer or equal to the limit, all checked items are guaranteed.
+- If you check more than the limit, a random selection (equal to the limit) will be chosen from your checked items.
+- With Shuffle Starting Items enabled, unchecked items may be added with a 25% chance each, but the total number of items will never exceed the limit.
 
-(Note that the total number of starting items may be below the limit, depending on the results of the random rolls.)
+(Note that the total number of starting items may still be below the limit, depending on the results of the random rolls.)
+
+---
 
 ## Shuffle Starting Spells
 
-If enabled, your starting spells will be random.
+When enabled, your starting spells will be randomized.
 
-- Checked starting spells are guaranteed (regardless of this setting).
-- Unchecked spells have a 25% chance to be a starting spell.
+- Checked spells are always included (unless you've checked more than the limit below).
+- Unchecked spells each have a 25% chance to be included.
 
 ## Starting Spell Limit
 
@@ -32,9 +36,13 @@ Options: No limit / 1 / 2 / 4
 
 Sets an upper limit on the number of starting spells.
 
-All checked spells are guaranteed starting spells. Additional spells have a 25% chance of being included, in no particular order, up to this limit.
+- If you check fewer or equal to the limit, all checked spells are guaranteed.
+- If you check more than the limit, a random selection (equal to the limit) will be chosen from your checked spells.
+- With Shuffle Starting Spells enabled, unchecked spells may be added with a 25% chance each, but the total number of spells will never exceed the limit.
 
-(Note that the total number of starting spell may be below the limit, depending on the results of the random rolls.)
+(Note that the total number of starting spells may still be below the limit, depending on the results of the random rolls.)
+
+---
 
 ## Heart Containers
 
