@@ -27,17 +27,31 @@ This increases seed generation time if it's set high, as the palace will have to
 Lets you select the number of item rooms per palace: 0-2 or Random.
 
 - Extra palace items (beyond the first) default to 200 P-Bags, but can be replaced or shuffled depending on other settings.
-
-- 0 Item Rooms:
-  - Palace items move to minor item locations.
-    - If there aren't enough minor items to replace (based on the number of starting items and heart containers), you will get a popup saying the flags are incompatible.
-    - If the item count depends on indeterminate flags, those flags will be re-rolled until valid.
-    - If needed, the "Include P-Bag Caves in Item Shuffle" setting will be overriden to make room.
-
 - Vanilla palaces: Extra item rooms replace random dead ends.
 
-- Random Item Rooms: Each palace gets 0–4 item rooms (varies by palace length/style).
-  - Clouds in the entrance screen and Ironknuckle statues by the entrance elevator indicate how many items there are in the palace.
+### 0 Item Rooms Per Palace:
+
+All palace items move to minor item locations.
+ - If needed, the "Include P-Bag Caves in Item Shuffle" setting will be overriden to make room.
+ - If there aren't enough minor items to replace (based on the number of starting items and heart containers), you will get a popup saying the flags are incompatible.
+ - If the item count depends on indeterminate flags, those flags will be re-rolled until valid.
+
+### Random Item Rooms Per Palace
+
+Random Item Rooms: Each palace gets 0–3 item rooms (varies by palace length/style).
+
+Clouds in the entrance screen and Ironknuckle statues by the entrance elevator indicate how many items there are in the palace.
+
+| Random Item Count Per Palace  | P1   | P2   | P3   | P4   | P5   | P6   |
+|-------------------------------|------|------|------|------|------|------|
+| Shortened                     | 0-1  | 0-2  | 0-1  | 0-2  | 0-2  | 0-2  |
+| Full-size                     | 0-2  | 0-2  | 0-2  | 0-2  | 0-3  | 0-3  |
+
+| Extra Palace Style Limitations | P1   | P2   | P3   | P4   | P5   | P6   |
+|--------------------------------|------|------|------|------|------|------|
+| Vanilla palace style           | 1 max| 1 max| 1 max| 1 max| 1 max| 1 max|
+| Vanilla Shuffled palace style  | 2 max| 2 max| 2 max| 2 max| 2 max| 2 max|
+
 
 ## Include Vanilla Rooms
 
