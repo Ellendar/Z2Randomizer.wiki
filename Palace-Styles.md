@@ -8,10 +8,6 @@ The same layout as the base game. If shorten palaces is on, 25% to 50% of rooms 
 
 The same rooms as the vanilla version of that palace, but the structure of them is reordered. The palaces will be the same size as they are in the original game.
 
-## Reconstructed
-
-The classic generated palace style. A new palace is created from the room pool selected. Rooms can connect anywhere, and the geometry is not guaranteed to make sense. Going left 3 times could put you back where you started. However, a connection between two rooms will be the same in both directions - if you enter a room and turn around you will always go back to the previous room.
-
 ## Sequential
 
 The palace is built from the selected room pool on a coordinate grid. You can only loop back to a previous room by taking a series of exits that form a complete loop — for example, going Right → Down → Left → Up from a room will bring you back to the same room.
@@ -19,6 +15,8 @@ The palace is built from the selected room pool on a coordinate grid. You can on
 Rooms are placed down one-by-one wherever they will fit. Afterwards, dead ends are added to any unconnected exits.
 
 This results in no bias in terms of which rooms are used, but introduces a bias in the shape of the palace based on the available rooms. This style also tends to create more dead ends than other styles.
+
+The same rooms as the vanilla version of that palace, but the structure of them is reordered. The palaces will be the same size as they are in the original game.
 
 ## Random Walk
 
@@ -29,6 +27,22 @@ First, a random layout of connected room shapes is generated. Then rooms that ha
 Duplicate rooms *may* show up in this palace style, regardless of No Duplicate Rooms-settings. This happens when the generated layout ends up having more rooms of a shape than are available in the room pool.
 
 Unlike the Sequential style, this avoids a bias in the shape of the palace, but introduces a bias in which rooms are selected. Rooms that are among the few rooms of their shape are going to appear a lot more often than rooms of common shapes.
+
+## Vanilla-Weighted
+
+A variation on random walk that is weighted to be more likely to be similar dimensions to the vanilla palace. The minimum distance to the boss is on average about the same as the vanilla distance to the boss in that palace.
+
+## Tower
+
+Climb to the top of the tower to fight the boss and place the gem. Palace geometry is coordinate-based, but loops around the outside of the tower horizontally. Each level of the tower has the same number of rooms, except lower floors may have up to 1 extra room. Because the boss is always at the top, leaving the boss room will always exit regardless of the palace exit setting.
+
+## Reconstructed
+
+The classic generated palace style. A new palace is created from the room pool selected. Rooms can connect anywhere, and the geometry is not guaranteed to make sense. Going left 3 times could put you back where you started. However, a connection between two rooms will be the same in both directions - if you enter a room and turn around you will always go back to the previous room.
+
+## Loopy
+
+A variation of reconstructed where all the deadends are replaced by more loops. Like in reconstructed, the geometry does not make sense, and these loops can take you anywhere else in the palace.
 
 ## Chaos
 
