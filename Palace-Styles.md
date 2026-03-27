@@ -30,7 +30,7 @@ Unlike the Sequential style, this avoids a bias in the shape of the palace, but 
 
 ## Vanilla-Weighted
 
-A variation on random walk that is weighted to be more likely to be similar dimensions to the vanilla palace. The minimum distance to the boss is on average about the same as the vanilla distance to the boss in that palace.
+A variation on random walk that is weighted to be more likely to be similar dimensions to the vanilla palace. The minimum distance to the boss is on average about the same as the vanilla distance to the boss in that palace. It also has a check to prevent long paths that do not lead to either the boss or an item.
 
 ## Tower
 
@@ -42,7 +42,7 @@ The classic generated palace style. A new palace is created from the room pool s
 
 ## Loopy
 
-A variation of reconstructed where all the deadends are replaced by more loops. Like in reconstructed, the geometry does not make sense, and these loops can take you anywhere else in the palace.
+A variation of reconstructed where all the deadends are replaced by more loops. Like in reconstructed, the geometry does not make sense, and these loops can take you anywhere else in the palace. Loopy palaces do not have any drop rooms.
 
 ## Chaos
 
