@@ -7,8 +7,6 @@ Several options in the `Customize` tab control custom music:
 * `Mix Custom and Original Music` includes the original Z2 tracks in the music shuffle candidates when using custom music. If disabled, original Z2 tracks will only be selected for uses that have no custom music candidates.
 * `Disable Unsafe Music` excludes tracks that are likely to be non-streaming-safe - that is, they are liable to be caught by copyright scanners on streaming platforms like Twitch. This should generally be enabled for seeds which are streamed, but may be disabled for seeds played privately to allow a larger music selection.
 
-**IMPORTANT**: There is a bug in z2ft in 4.3.x that can make games played on save slot #2 uncompletable, and is fixed in 4.4. **Do not use save slot #2 when custom music is enabled in 4.3.x.**
-
 # Libraries
 
 For copyright reasons music tracks are not included in the randomizer and must be manually supplied through library files. These are [JSON5](https://json5.org/) files which contain [FamiTracker](https://github.com/Dn-Programming-Core-Management/Dn-FamiTracker) modules in `.bin` format - the binary format resulting from exporting FTMs through Dn-FamiTracker, and the same format used in FT NSFs. However, the library files also contain metadata about where in the seed each track may be used by the randomizer.
