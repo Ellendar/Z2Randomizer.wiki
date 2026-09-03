@@ -36,6 +36,14 @@ A variation on random walk that is weighted to be more likely to be similar dime
 
 Climb to the top of the tower to fight the boss and place the gem. Palace geometry is coordinate-based, but loops around the outside of the tower horizontally. Each level of the tower has the same number of rooms, except lower floors may have up to 1 extra room. Because the boss is always at the top, leaving the boss room will always exit regardless of the palace exit setting.
 
+## Mirror
+
+Mirror Palaces are built from two mirrored halves. As you move left from the center column, each room you encounter is a mirrored version of the room at the same position in the right half.
+
+Item rooms and boss rooms are the exception. These rooms are not mirrored and will be placed where they fit, with the restriction that they must all share the same room exit configuration, or a horizontally mirrored version of it. For example, if the boss room has a downward elevator, every item room must also have a downward elevator.
+
+Enemy placements are mirrored as well, but random enemies are rolled independently for each side.
+
 ## Reconstructed
 
 The classic generated palace style. A new palace is created from the room pool selected. Rooms can connect anywhere, and the geometry is not guaranteed to make sense. Going left 3 times could put you back where you started. However, a connection between two rooms will be the same in both directions - if you enter a room and turn around you will always go back to the previous room.
