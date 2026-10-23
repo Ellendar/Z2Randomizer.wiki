@@ -50,7 +50,7 @@ The classic generated palace style. A new palace is created from the room pool s
 
 ## Loopy
 
-A variation of reconstructed where all the deadends are replaced by more loops. Like in reconstructed, the geometry does not make sense, and these loops can take you anywhere else in the palace. Loopy palaces do not have any drop rooms.
+A variation of reconstructed where all the deadends are replaced by more loops. Like in reconstructed, the geometry does not make sense, and these loops can take you anywhere else in the palace. Loopy palaces do not have any drop rooms. This style does not appear via any random option.
 
 ## Chaos
 
@@ -58,8 +58,8 @@ The opposite of sane layouts. Every exit takes you to another room, but the retu
 
 ## Random (All Same)
 
-A random style (other than chaos) is selected, and all palaces will have that style.
+A random style (other than Loopy & Chaos) is selected, and all palaces will have that style.
 
 ## Random (Per Palace)
 
-For each palace, a random style (other than chaos) is selected. Each palace's style may be different.
+For each palace, a random style (other than Loopy & Chaos) is selected. Each palace's style may be different.
